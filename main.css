@@ -193,7 +193,7 @@ html { scroll-padding-top: calc(var(--story-tools-height) + 18px); }
 #story-page #main-story .chapter-heading .section-label { margin-bottom:18px; }
 #story-page #main-story .chapter-heading h3 { font:700 clamp(27px,3.2vw,38px)/1.25 var(--story-mono); letter-spacing:-1px; margin:0 0 18px; }
 #story-page #main-story .interview-role { font-size:14px; color:#546078; margin:0; }
-#story-page #main-story .financial-figure { font-weight:700; background:#e7e0f4; padding:1px 3px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+#story-page #main-story .financial-figure { font-weight:700; background:#e7e0f4; padding:1px 0; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
 #story-page #main-story .interview-quote { padding:24px 0 24px 26px; margin:35px 0; border-left:5px solid #9a83bb; }
 #story-page #main-story .interview-quote p { font:500 clamp(18px,1.8vw,22px)/1.7 Verdana,Arial,sans-serif; margin:0; }
 #story-page #main-story .reported-finding { border:var(--story-line); background:#eee9f8; box-shadow:4px 4px 0 var(--navy); padding:22px 25px; margin:34px 4px 38px 0; }
@@ -481,4 +481,14 @@ html { scroll-padding-top: calc(var(--story-tools-height) + 18px); }
     padding: 18px;
     font-size: 16px;
   }
+}
+/* Voicebook playback hint */
+#story-page .audio-play-hint {
+  margin: 18px 0 12px;
+  font-family: var(--story-mono, monospace);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #8064a5;
+  text-align: left;
 }
